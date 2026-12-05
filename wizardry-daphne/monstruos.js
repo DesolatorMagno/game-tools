@@ -32,7 +32,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -62,7 +63,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -92,7 +94,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -122,7 +125,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -158,7 +162,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -328,7 +333,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "カタコンベ",
@@ -370,7 +376,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -400,7 +407,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -470,7 +478,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "カタコンベ",
@@ -517,10 +526,59 @@ window.MONSTRUOS = [
   "raza": "magico",
   "lugares": [
    {
-    "jp": "交易水路",
-    "en": "Trade Waterways",
+    "jp": "交易水路 -6丁目-",
+    "en": "Trade Waterways, 6th district",
     "etapa": 2,
-    "tipo": "abismo"
+    "tipo": "abismo",
+    "nota": "El más recomendado en las guías de AppMedia (nov 2026) para misiones de Creeping Coin. En los primeros distritos casi no sale. Truco de una guía: abrir el mapa desde el harken, ir a la entrada y volver al harken, varias veces"
+   },
+   {
+    "jp": "交易水路 -5区-",
+    "en": "Trade Waterways, 5th district",
+    "probable": true,
+    "etapa": 2,
+    "tipo": "abismo",
+    "nota": "Según un comentario de wiki (resumen de búsqueda): al oeste del harken salen 4 enemigos juntos en poco espacio. Sin confirmar"
+   },
+   {
+    "jp": "交易水路 -4区-",
+    "en": "Trade Waterways, 4th district",
+    "probable": true,
+    "etapa": 2,
+    "tipo": "abismo",
+    "nota": "Comentario de wiki: la segunda sala desde la entrada. En el 2.º distrito, los símbolos voladores suelen ser monedas. Sin confirmar"
+   },
+   {
+    "jp": "青銅等級試験",
+    "en": "Bronze Exam",
+    "etapa": null,
+    "tipo": "examen",
+    "examen": 2,
+    "nota": "Sale aquí y se puede aprovechar mientras buscas un Mimic (AppMedia, nov 2026)"
+   },
+   {
+    "jp": "船内2層 -ラウンジ-",
+    "en": "Port Town Grand Legion, ship 2F (Lounge)",
+    "probable": true,
+    "etapa": 2,
+    "tipo": "abismo",
+    "nota": "Sale junto con muchos aventureros hostiles, pero «no en gran cantidad» (AppMedia, nov 2026)"
+   },
+   {
+    "jp": "薬種の古跡",
+    "en": "Herbalist Shrine (Isberg)",
+    "probable": true,
+    "etapa": 4,
+    "tipo": "abismo",
+    "nota": "Lv 51–70 según leveling.guide"
+   },
+   {
+    "jp": "魔女の洞窟",
+    "en": "Witch's Cave (Isberg)",
+    "probable": true,
+    "etapa": 4,
+    "tipo": "abismo",
+    "nota": "Lv 60–70 según leveling.guide"
    },
    {
     "jp": "古城跡",
@@ -532,13 +590,15 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens. Reporte tuyo: no salió en los Dens de Tierra ni de Fuego tras varias vueltas"
    }
   ],
   "no": 31,
   "v": [
    "Earth Creeping Coins"
-  ]
+  ],
+  "c": "Piso exacto: las guías hablan de «distritos» del Trade Waterways (hay 6). El Earth Creeping Coins sale en el Steel Exam (Lv 50)"
  },
  {
   "jp": "イビルアイ",
@@ -575,7 +635,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 8,
@@ -599,7 +660,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 54,
@@ -664,7 +726,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "カタコンベ",
@@ -728,7 +791,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "カタコンベ",
@@ -833,7 +897,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 39,
@@ -873,7 +938,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 41,
@@ -893,7 +959,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 42,
@@ -913,7 +980,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 43,
@@ -941,7 +1009,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 10143
@@ -960,7 +1029,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 6,
@@ -1031,7 +1101,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 38,
@@ -1120,7 +1191,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -1154,7 +1226,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "豪雪地帯",
@@ -1243,7 +1316,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 32
@@ -1262,7 +1336,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 33,
@@ -1316,7 +1391,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    }
   ],
   "no": 57
@@ -1467,7 +1543,8 @@ window.MONSTRUOS = [
     "jp": "魔窟",
     "en": "Dens (varios elementos)",
     "etapa": 1,
-    "tipo": "den"
+    "tipo": "den",
+    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
    },
    {
     "jp": "カタコンベ",

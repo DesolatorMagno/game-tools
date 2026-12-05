@@ -14,6 +14,8 @@ Este proyecto es personal, sin fines de lucro y sin relación con los creadores 
 | [Wizardry Wiki (wiki.gg): Monsters](https://wizardry.wiki.gg/wiki/Wizardry_Variants_Daphne/Monsters) (EN) | Nombres en inglés de unos 25 monstruos | `monstruos.js` (campo `en`) |
 
 | Compendio del propio juego (lista de nombres con su número de bestiario, aportada por el usuario; transcrita de capturas con el OCR de Gemini y revisada por el usuario contra las capturas el 2026-11-16: los 89 nombres coinciden, incluido «Earth Creeping Coins» en plural) | Nombres oficiales en inglés de ~60 monstruos y sus variantes (Red Goblin, Earth Slime…), cruzados por número con Gamerch | `wizardry-daphne/monstruos.js` (campos `en`, `no`, `v`) |
+| [AppMedia: misión «Tesoro dormido» (Creeping Coin)](https://appmedia.jp/wizdaphne/80028955) y [AppMedia: «Búsqueda de tesoros»](https://appmedia.jp/wizdaphne/79535204) (JP, 2026-11-30) | Dónde cazar Creeping Coin: Trade Waterways 6.º distrito, Bronze Exam y la Lounge del barco | `wizardry-daphne/monstruos.js` |
+| [leveling.guide: Creeping Coin](https://leveling.guide/ja/wizva/enemies/creeping-coins/) (JP) | Regiones y niveles del Creeping Coin (Trade Waterways, Herbalist Shrine, Witch's Cave) | `wizardry-daphne/monstruos.js` |
 | Mapa del propio juego (captura del usuario) | Nombre global *Valeon Grasslands* (ヴァレオン大草原) | `data.js`, `monstruos.js` |
 
 Dentro de la guía de fasterthoughts.io se consultaron estas secciones: Beginning Abyss, Port Town / Grand Legion (Trade Waterways), Guarda Fortress, Isberg, Grade Exams, y Den of Earth / Fire / Wind / Light / Water.

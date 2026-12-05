@@ -112,6 +112,7 @@
     if (m.v && m.v.length) detalleMonstruo.append(el("p", "monstruos", "Variantes: " + m.v.join(", ")));
     const raza = razas.find(r => r.id === m.raza);
     detalleMonstruo.append(el("p", "monstruos", raza ? `Raza: ${raza.en} (${raza.jp})` : "Raza: la fuente no la indica"));
+    if (m.c) detalleMonstruo.append(el("p", "aviso", m.c));
     if (m.especial) detalleMonstruo.append(el("p", "aviso", "Monstruo importante (jefe o especial), no un enemigo común."));
     detalleMonstruo.append(el("p", "meta", "Los lugares son los principales; la lista no es exhaustiva."));
     pintarLugares(detalleMonstruo, m.lugares);
