@@ -15,6 +15,9 @@ Este proyecto es personal, sin fines de lucro y sin relación con los creadores 
 
 | Compendio del propio juego (lista de nombres con su número de bestiario, aportada por el usuario; transcrita de capturas con el OCR de Gemini y revisada por el usuario contra las capturas el 2026-11-16: los 89 nombres coinciden, incluido «Earth Creeping Coins» en plural) | Nombres oficiales en inglés de ~60 monstruos y sus variantes (Red Goblin, Earth Slime…), cruzados por número con Gamerch | `wizardry-daphne/monstruos.js` (campos `en`, `no`, `v`) |
 | [AppMedia: misión «Tesoro dormido» (Creeping Coin)](https://appmedia.jp/wizdaphne/80028955) y [AppMedia: «Búsqueda de tesoros»](https://appmedia.jp/wizdaphne/79535204) (JP, 2026-11-30) | Dónde cazar Creeping Coin: Trade Waterways 6.º distrito, Bronze Exam y la Lounge del barco | `wizardry-daphne/monstruos.js` |
+| [AppMedia: misiones «Camino del entrenamiento»](https://appmedia.jp/wizdaphne/80003440), [AppMedia: dónde cazar cada raza](https://appmedia.jp/wizdaphne/78564860), [AppMedia: «Adquisición de insectos grandes»](https://appmedia.jp/wizdaphne/79710050) y un [blog de misiones de caza](https://uce.tanemaki2019.com/wizdaphne/subjugation_mission/) (JP, 2026-12-13) | Pisos concretos: Flying Sword en Beginning Abyss B7F (sala con llave) y B8F; Abyssal Insect en el Goblin Den de B3F y en la Mina 1F de Isberg; la mina como sitio de «mata 100» | `wizardry-daphne/monstruos.js` (Abyssal Insect, Vorpal Bunny, Flying Sword) |
+| [Wikiwiki: 属性の魔窟](https://wikiwiki.jp/wiz_daphne/属性の魔窟) y [縁深き者/クビキリ・バニー](https://wikiwiki.jp/wiz_daphne/縁深き者/クビキリ・バニー) (JP, 2026-12-13) | Qué tipos de monstruo salen en cada Den (tierra y fuego: insectos; viento y luz: Vorpal Bunny) y la quest de los 4 conejos en B4F | `wizardry-daphne/monstruos.js` |
+| [leveling.guide](https://leveling.guide/ja/wizva/enemies/flying-sword/) (JP, 2026-12-13) | Rangos de nivel de Flying Sword y Wind Abyssal Insect (sin pisos) | `wizardry-daphne/monstruos.js` (notas) |
 | [leveling.guide: Creeping Coin](https://leveling.guide/ja/wizva/enemies/creeping-coins/) (JP) | Regiones y niveles del Creeping Coin (Trade Waterways, Herbalist Shrine, Witch's Cave) | `wizardry-daphne/monstruos.js` |
 | Mapa del propio juego (captura del usuario) | Nombre global *Valeon Grasslands* (ヴァレオン大草原) | `data.js`, `monstruos.js` |
 
@@ -42,6 +45,7 @@ Algunos datos vienen de la experiencia de juego del autor, no de una página:
 
 - Los nombres en inglés marcados `probable: true` en los datos son deducciones, no están confirmados en el juego.
 - Una hoja de cálculo comunitaria que apareció en búsquedas ya no existe (error 410) y no se usó.
+- Los pisos de Vorpal Bunny, Abyssal Insect y Flying Sword salen de guías de misiones y no de un bestiario completo; el elemento exacto de cada Den por monstruo sigue sin confirmarse (Wind Abyssal Insect solo aparece en leveling.guide).
 - Los datos de los sitios japoneses se tradujeron del japonés; puede haber matices perdidos.
 
 ## Cómo corregir un dato

@@ -398,17 +398,31 @@ window.MONSTRUOS = [
   "lugares": [
    {
     "jp": "はじまりの奈落",
-    "en": "Beginning Abyss",
+    "en": "Beginning Abyss · B7F Dead Labyrinth (死者の迷宮/死者の間)",
     "etapa": 1,
     "tipo": "abismo",
-    "nota": "Piso/zona: B7F"
+    "nota": "El mejor sitio según AppMedia y un blog de misiones: la sala con llave en la esquina inferior izquierda de B7F suelta muchos grupos seguidos; salen a veces 4 a la vez. Se cuentan como 'magic creature'. También en el mapa SE de B7F sin puerta (comentarios)"
    },
    {
-    "jp": "魔窟",
-    "en": "Dens (varios elementos)",
+    "jp": "はじまりの奈落",
+    "en": "Beginning Abyss · B8F deepest",
     "etapa": 1,
+    "tipo": "abismo",
+    "nota": "Salen varios por combate, pero es más difícil de recorrer que la sala de B7F"
+   },
+   {
+    "jp": "火の魔窟",
+    "en": "Den of Fire",
+    "etapa": 2,
     "tipo": "den",
-    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
+    "nota": "Los Dens de fuego, viento y luz incluyen 'magic creatures'; el elemento exacto de Flying Sword en cada Den no está confirmado (en el bestiario de la comunidad hay un 'Wind Flying Sword' en Wind Den)"
+   },
+   {
+    "jp": "風の魔窟",
+    "en": "Den of Wind",
+    "etapa": 2,
+    "tipo": "den",
+    "nota": "Existe 'Wind Flying Sword' (bestiario de la comunidad)"
    },
    {
     "jp": "豪雪地帯",
@@ -418,7 +432,8 @@ window.MONSTRUOS = [
    }
   ],
   "no": 15,
-  "en": "Flying Sword"
+  "en": "Flying Sword",
+  "c": "Se encuentra sobre todo en Beginning Abyss B7F–B8F; para misiones de magic creature son una de las mejores fuentes."
  },
  {
   "jp": "ミミック",
@@ -623,7 +638,29 @@ window.MONSTRUOS = [
     "jp": "はじまりの奈落",
     "en": "Beginning Abyss",
     "etapa": 1,
-    "tipo": "abismo"
+    "tipo": "abismo",
+    "nota": "B3F: el Goblin Den (se entra desde el lado derecho del mapa de B3F) tiene muchos bichos (虫). También B7F (Dead Labyrinth), donde salen junto a Flying Sword, Goblin y Skeleton (AppMedia). Rango general en wikis: B3F–B5F"
+   },
+   {
+    "jp": "土の魔窟",
+    "en": "Den of Earth",
+    "etapa": 1,
+    "tipo": "den",
+    "nota": "La wiki lista 'insectos de tierra' (Desert Insect / Desert Fly). Para la quest 'Large Insect Procurement' se recorre todo el Den, no hay punto fijo: salen al azar"
+   },
+   {
+    "jp": "火の魔窟",
+    "en": "Den of Fire",
+    "etapa": 2,
+    "tipo": "den",
+    "nota": "La wiki lista insectos de fuego (Volcano Insect). Muchos enemigos por grupo (5 a 8 por símbolo)"
+   },
+   {
+    "jp": "風の魔窟",
+    "en": "Den of Wind",
+    "etapa": 2,
+    "tipo": "den",
+    "nota": "leveling.guide lista un 'Wind Abyssal Insect' en la zona nv. 35–38; la wiki de Wikiwiki no lo menciona para este Den: dato a confirmar"
    },
    {
     "jp": "不落の城塞",
@@ -632,18 +669,19 @@ window.MONSTRUOS = [
     "tipo": "abismo"
    },
    {
-    "jp": "魔窟",
-    "en": "Dens (varios elementos)",
-    "etapa": 1,
-    "tipo": "den",
-    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
+    "jp": "豪雪地帯",
+    "en": "Isberg · Stage 7 Mine 1F",
+    "etapa": 4,
+    "tipo": "abismo",
+    "nota": "Nombre en inglés sin confirmar (jp: 行程7 寂れた鉱山1F). AppMedia lo recomienda para misiones 'mata 100 de X': salen Gas Cloud, Goblin, Vorpal Bunny, Slime y Abyssal Insect juntos"
    }
   ],
   "no": 8,
   "v": [
    "Desert Insect",
    "Volcano Insect"
-  ]
+  ],
+  "c": "Variantes por zona (Desert/Volcano/Wind). En el Den of Earth, Abyssal Insect = 'Desert Insect' y Dragon Fly = 'Desert Fly'."
  },
  {
   "jp": "フライ",
@@ -1185,31 +1223,47 @@ window.MONSTRUOS = [
     "en": "Beginning Abyss",
     "etapa": 1,
     "tipo": "abismo",
-    "nota": "Piso/zona: del B4F hacia abajo"
+    "nota": "B4F y B5F (wikis: B4F–B5F, nv. 21–23 en la beta). El Gamerch dice 'del B4F hacia abajo'; gmnavi también lo ubica en B6F (nv. 13–16) y B6F–B8F"
    },
    {
-    "jp": "魔窟",
-    "en": "Dens (varios elementos)",
+    "jp": "はじまりの奈落",
+    "en": "Beginning Abyss · B4F (guild quest)",
     "etapa": 1,
+    "tipo": "abismo",
+    "nota": "La quest del gremio 'Obsessive Killer Rabbit' (執念の殺戮ウサギ, se pide con B5F alcanzado) manda a B4F: son 4 combates fijos tocando cadáveres, el conejo es un jefe reforzado que huye y se repite hasta 4 veces. Cuenta como 4 conejos, pero es más difícil que uno normal"
+   },
+   {
+    "jp": "風の魔窟",
+    "en": "Den of Wind",
+    "etapa": 2,
     "tipo": "den",
-    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
+    "nota": "Wikiwiki lo destaca como enemigo del Den de viento (Wind Vorpal Bunny)"
+   },
+   {
+    "jp": "光の魔窟",
+    "en": "Den of Light",
+    "etapa": 3,
+    "tipo": "den",
+    "nota": "Hay Light Vorpal Bunny normal y una versión ★ con reliquia (Wikiwiki)"
    },
    {
     "jp": "豪雪地帯",
-    "en": "Isberg",
+    "en": "Isberg · Stage 7 Mine 1F",
     "etapa": 4,
-    "tipo": "abismo"
+    "tipo": "abismo",
+    "nota": "Nombre en inglés sin confirmar (jp: 行程7 寂れた鉱山1F). AppMedia lo recomienda para misiones 'mata 100 Vorpal Bunny': salen junto con Gas Cloud, Goblin, Slime y Abyssal Insect"
    },
    {
     "jp": "鉛等級試験",
     "en": "Lead Exam",
     "etapa": null,
     "tipo": "examen",
-    "examen": 1,
-    "nota": "Salen entre los enemigos extra con los que empieza el jefe; huir reinicia el grupo y se pueden repetir hasta que salgan solo conejos (mueren muy rápido)"
+    "nota": "Salen entre los enemigos extra con los que empieza el jefe; huir reinicia el grupo y se pueden repetir hasta que salgan solo conejos (mueren muy rápido)",
+    "examen": 1
    }
   ],
-  "no": 10
+  "no": 10,
+  "c": "Variantes por elemento (Wind/Light). La wiki no lo lista en los Dens de tierra y fuego."
  },
  {
   "jp": "ホーク",
