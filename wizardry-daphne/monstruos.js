@@ -743,6 +743,36 @@ window.MONSTRUOS = [
   "raza": "hada",
   "lugares": [
    {
+    "jp": "鉛等級試験",
+    "en": "Lead Exam",
+    "etapa": null,
+    "tipo": "examen",
+    "examen": 1,
+    "nota": "Apuntar a 6 pixies"
+   },
+   {
+    "jp": "青銅等級試験",
+    "en": "Bronze Exam",
+    "etapa": null,
+    "tipo": "examen",
+    "examen": 2,
+    "nota": "3-4 pixies"
+   },
+   {
+    "jp": "火の魔窟",
+    "en": "Den of Fire",
+    "etapa": 2,
+    "tipo": "den",
+    "nota": "Fire Entity y Fire Pixie; 5-8 enemigos por símbolo. Nivel aprox. 30"
+   },
+   {
+    "jp": "風の魔窟",
+    "en": "Den of Wind",
+    "etapa": 2,
+    "tipo": "den",
+    "nota": "Air Entity (frecuentes) y Pixie. Nivel aprox. 38"
+   },
+   {
     "jp": "交易水路",
     "en": "Trade Waterways",
     "etapa": 2,
@@ -761,46 +791,23 @@ window.MONSTRUOS = [
     "tipo": "evento"
    },
    {
-    "jp": "魔窟",
-    "en": "Dens (varios elementos)",
-    "etapa": 1,
-    "tipo": "den",
-    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
-   },
-   {
     "jp": "カタコンベ",
     "etapa": null,
     "tipo": null
    },
    {
-    "jp": "鉛等級試験",
-    "en": "Lead Exam",
-    "etapa": null,
-    "tipo": "examen",
-    "examen": 1,
-    "nota": "Apuntar a 6 pixies"
-   },
-   {
-    "jp": "青銅等級試験",
-    "en": "Bronze Exam",
-    "etapa": null,
-    "tipo": "examen",
-    "examen": 2,
-    "nota": "3–4 pixies"
-   },
-   {
     "jp": "別離の洞窟",
-    "etapa": null,
+    "etapa": 3,
     "tipo": null,
-    "nota": "3 pixies"
+    "nota": "3 pixies. Requiere haber llegado a Guarda Fortress"
    },
    {
     "jp": "白亜の狼穴",
-    "en": "Alabaster Hunting (evento)",
+    "en": "Alabaster Hunting (event)",
     "probable": true,
-    "etapa": null,
+    "etapa": 4,
     "tipo": "evento",
-    "nota": "3 pixies"
+    "nota": "Se abre al pisar la Route 1 de Isberg. B2F: 2 pixies en la fila trasera junto a 2 Gorgons; enemigos de nivel 66-68"
    }
   ],
   "no": 44,
@@ -814,6 +821,55 @@ window.MONSTRUOS = [
   "raza": "espiritu",
   "lugares": [
    {
+    "jp": "土の魔窟",
+    "en": "Den of Earth",
+    "etapa": 1,
+    "tipo": "den",
+    "nota": "Earth Entity, frecuentes. Nivel aprox. 16-18"
+   },
+   {
+    "jp": "火の魔窟",
+    "en": "Den of Fire",
+    "etapa": 2,
+    "tipo": "den",
+    "nota": "Fire Entity y Fire Pixie; 5-8 enemigos por símbolo. Nivel aprox. 30"
+   },
+   {
+    "jp": "風の魔窟",
+    "en": "Den of Wind",
+    "etapa": 2,
+    "tipo": "den",
+    "nota": "Air Entity (frecuentes) y Pixie. Nivel aprox. 38"
+   },
+   {
+    "jp": "青銅等級試験",
+    "en": "Bronze Exam",
+    "etapa": null,
+    "tipo": "examen",
+    "examen": 2,
+    "nota": "2-3 espíritus por grupo. Los Air Entity de la ruta son débiles al fuego (Scroll of Rockfall no basta)"
+   },
+   {
+    "jp": "怨嗟の洞窟",
+    "en": "Cave of Malice",
+    "probable": true,
+    "etapa": null,
+    "tipo": null,
+    "nota": "B2F este: 3 espíritus fijos, reaparecen al salir y entrar"
+   },
+   {
+    "jp": "ル・ビッケンの洞窟",
+    "etapa": null,
+    "tipo": null,
+    "nota": "4-5 espíritus"
+   },
+   {
+    "jp": "別離の洞窟",
+    "etapa": 3,
+    "tipo": null,
+    "nota": "Espíritus, humanos y demonios. Requiere haber llegado a Guarda Fortress"
+   },
+   {
     "jp": "ヴァレオン大草原",
     "etapa": null,
     "tipo": null,
@@ -826,13 +882,6 @@ window.MONSTRUOS = [
     "tipo": "evento"
    },
    {
-    "jp": "魔窟",
-    "en": "Dens (varios elementos)",
-    "etapa": 1,
-    "tipo": "den",
-    "nota": "Gamerch indica el elemento del den con un ícono que no se pudo leer: no tiene por qué salir en todos los Dens"
-   },
-   {
     "jp": "カタコンベ",
     "etapa": null,
     "tipo": null
@@ -841,8 +890,12 @@ window.MONSTRUOS = [
   "no": 45,
   "en": "Air Entity",
   "v": [
+   "Earth Entity",
+   "Fire Entity",
    "Dark Entity",
-   "Fire Entity"
+   "Light Entity",
+   "Ice Entity",
+   "Water Entity"
   ]
  },
  {
